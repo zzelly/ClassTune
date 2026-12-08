@@ -1,9 +1,9 @@
-version=0.1.1
+version=0.1.2
 date=2026-12-08
-note=새 탭 '자료': USB를 꽂으면 발표 · 한글 · PDF · 영상 파일을 바로 열기 (슬라이드쇼로 열기도)
-note=로그인이 남지 않는 인터넷 (엣지 · 크롬 · 웨일 시크릿 창)
-note=켤 때 소리를 TV로 · 음량 맞추기, 매일 정해진 시각에 PC 끄기
-note=탭 순서를 강의 · 안내판 · 화면 · 소리 순으로, 디자인 다듬기
-url=https://github.com/zzelly/ClassTune/releases/download/v0.1.1/ClassTune_v0.1.1_Setup.exe
-sha256=f9e3e4fd2736efd2c8283db7d9dc2843a21c2808e6ff9ec24bb0f0b4f390db65
-size=2592359
+note=도움말 · 프로그램 정보 창 (오른쪽 위 [도움말], 설정 탭)
+note=설정 탭 새 모양: 테마 색 견본으로 고르기, 문의처 칸
+note=탭 순서를 강사용(강의 · 안내판 · 자료 · PC 정리) → 관리용(화면 · 소리 · 설정) 으로
+note=고르기 칸 폭 · 단추 정렬 다듬기
+url=https://github.com/zzelly/ClassTune/releases/download/v0.1.2/ClassTune_v0.1.2_Setup.exe
+sha256=85f6e20642ea70e43c5e07284f59d330d180f69bd4e5059acd690170895f4296
+size=2596494
