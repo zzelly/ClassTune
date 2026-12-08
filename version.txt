@@ -5,5 +5,5 @@ note=로그인이 남지 않는 인터넷 (엣지 · 크롬 · 웨일 시크릿 
 note=켤 때 소리를 TV로 · 음량 맞추기, 매일 정해진 시각에 PC 끄기
 note=탭 순서를 강의 · 안내판 · 화면 · 소리 순으로, 디자인 다듬기
 url=https://github.com/zzelly/ClassTune/releases/download/v0.1.1/ClassTune_v0.1.1_Setup.exe
-sha256=471766fb2d61d7583bb5df1a50df74251ee55b63e0dd1ff9c036cedea759b089
+sha256=f9e3e4fd2736efd2c8283db7d9dc2843a21c2808e6ff9ec24bb0f0b4f390db65
 size=2592359
