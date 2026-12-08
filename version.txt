@@ -1,9 +1,9 @@
-version=0.1.0
+version=0.1.1
 date=2026-12-08
-note=강의실 PC 도우미 첫 시험판
-note=TV 화면 보내기(복제 · 확장 · TV만 · PC만) · TV 안 나올 때 한 번에 고치기 · 해상도
-note=소리 TV/스피커 전환 · 음량 · 마이크, 쉬는 시간 타이머 · 시계 · 화면 가리기 · 번호 뽑기
-note=안내판 · 와이파이 QR, 수업 끝 정리 · PC 끄기 예약, 자동 업데이트
-url=https://github.com/zzelly/ClassTune/releases/download/v0.1.0/ClassTune_v0.1.0_Setup.exe
-sha256=fe9a67086f46e74a782924868602bd63290fedbb2fa006604eff97515e7f7733
-size=2569770
+note=새 탭 '자료': USB를 꽂으면 발표 · 한글 · PDF · 영상 파일을 바로 열기 (슬라이드쇼로 열기도)
+note=로그인이 남지 않는 인터넷 (엣지 · 크롬 · 웨일 시크릿 창)
+note=켤 때 소리를 TV로 · 음량 맞추기, 매일 정해진 시각에 PC 끄기
+note=탭 순서를 강의 · 안내판 · 화면 · 소리 순으로, 디자인 다듬기
+url=https://github.com/zzelly/ClassTune/releases/download/v0.1.1/ClassTune_v0.1.1_Setup.exe
+sha256=471766fb2d61d7583bb5df1a50df74251ee55b63e0dd1ff9c036cedea759b089
+size=2592359
